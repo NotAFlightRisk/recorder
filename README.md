@@ -141,7 +141,7 @@ You will require:
 
 * [libmosquitto](http://mosquitto.org) unless you disable MQTT during building, but see below for platform instructions
 * [libCurl](http://curl.haxx.se/libcurl/)
-* [lmdb](http://symas.com/mdb) (included)
+* [lmdb](http://symas.com/mdb)
 * [libconfig](http://www.hyperrealm.com/libconfig/)
 * Optionally [Lua](http://lua.org)
 * Optionally [libsodium](https://github.com/jedisct1/libsodium) for secret-key encryption of payloads
@@ -151,7 +151,7 @@ You need a current version of libmosquitto (and you probably require the Mosquit
 On Debian, you can install the needed packages with:
 
 ```
-apt-get install build-essential linux-headers-$(uname -r) libcurl4-openssl-dev libmosquitto-dev liblua5.4-dev libsodium-dev libconfig-dev uuid-dev
+apt-get install build-essential linux-headers-$(uname -r) libcurl4-openssl-dev libmosquitto-dev liblua5.4-dev libsodium-dev libconfig-dev liblmdb-dev uuid-dev
 ```
 
 On CentOS 7:
